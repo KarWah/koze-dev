@@ -108,7 +108,7 @@ export default async function ProjectDetailPage(
           </div>
         )}
 
-        <p className="text-lg leading-relaxed text-zinc-600 dark:text-zinc-400">
+        <p className="whitespace-pre-wrap text-lg leading-relaxed text-zinc-600 dark:text-zinc-400">
           {desc}
         </p>
 
