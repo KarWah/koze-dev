@@ -108,9 +108,13 @@ export default async function ProjectDetailPage(
           </div>
         )}
 
-        <p className="whitespace-pre-wrap text-lg leading-relaxed text-zinc-600 dark:text-zinc-400">
-          {desc}
-        </p>
+        <div className="text-lg leading-relaxed text-zinc-600 dark:text-zinc-400">
+          {desc.split('\\n').map((paragraph, index) => (
+            <p key={index} className={paragraph.trim() === "" ? "hidden" : "mb-5"}>
+              {paragraph}
+            </p>
+          ))}
+        </div>
 
         {(project.liveUrl || project.repoUrl) && (
           <div className="mt-10 flex flex-wrap gap-4">
