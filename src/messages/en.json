@@ -16,11 +16,12 @@
     "viewAll": "View all projects"
   },
   "projects": {
-    "heading": "Projects",
-    "all": "All Projects",
-    "viewProject": "View Project",
-    "techUsed": "Built with"
-  },
+      "heading": "Projects",
+      "viewProject": "View project",
+      "liveDemo": "Live demo",
+      "sourceCode": "Source code",
+      "backToProjects": "Back to projects"
+    },
   "about": {
     "heading": "About Me",
     "bio": "I'm a Developer driven by a curiosity for technology. I enjoy learning new concepts, experimenting with AI, and building software that solves actual problems.",
@@ -60,4 +61,5 @@
     "title": "Koze.dev — Karl's Portfolio",
     "description": "Developer portfolio — projects, about, and contact."
   }
+  
 }

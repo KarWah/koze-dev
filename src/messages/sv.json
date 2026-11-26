@@ -16,10 +16,11 @@
     "viewAll": "Visa alla projekt"
   },
   "projects": {
-    "heading": "Projekt",
-    "all": "Alla projekt",
-    "viewProject": "Visa projekt",
-    "techUsed": "Byggd med"
+      "heading": "Projekt",
+      "viewProject": "Visa projekt",
+      "liveDemo": "Live-demo",
+      "sourceCode": "Källkod",
+      "backToProjects": "Tillbaka till projekt"
   },
   "about": {
     "heading": "Om mig",

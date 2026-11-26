@@ -8,19 +8,36 @@ datasource db {
 }
 
 model Project {
-  id          String   @id @default(cuid())
-  slug        String   @unique
+  id          String         @id @default(cuid())
+  slug        String         @unique
   titleEn     String
   titleSv     String
-  descEn      String   @db.Text
-  descSv      String   @db.Text
+  descEn      String         @db.Text
+  descSv      String         @db.Text
+  contentEn   String?        @db.Text
+  contentSv   String?        @db.Text
   previewUrl  String?
-  previewType String   @default("image")
+  previewType String         @default("image")
   repoUrl     String?
   liveUrl     String?
   techStack   String[]
-  sortOrder   Int      @default(0)
-  featured    Boolean  @default(false)
-  createdAt   DateTime @default(now())
-  updatedAt   DateTime @updatedAt
+  sortOrder   Int            @default(0)
+  featured    Boolean        @default(false)
+  media       ProjectMedia[]
+  createdAt   DateTime       @default(now())
+  updatedAt   DateTime       @updatedAt
+}
+
+model ProjectMedia {
+  id        String   @id @default(cuid())
+  projectId String
+  project   Project  @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  url       String
+  type      String   @default("image")
+  captionEn String?
+  captionSv String?
+  sortOrder Int      @default(0)
+  createdAt DateTime @default(now())
+
+  @@index([projectId])
 }
