@@ -32,7 +32,11 @@ export default function ProjectCard({
   const [imgError, setImgError] = useState(false);
 
   const title = locale === "sv" ? project.titleSv : project.titleEn;
-  const desc = locale === "sv" ? project.descSv : project.descEn;
+  // DB text may contain literal "\n" sequences (same normalisation as the detail page)
+  const desc = (locale === "sv" ? project.descSv : project.descEn).replace(
+    /\\n/g,
+    "\n",
+  );
 
   const previewSrc =
     project.previewUrl ??
@@ -74,7 +78,7 @@ export default function ProjectCard({
         <div className="grid grid-rows-[0fr] group-hover:grid-rows-[1fr] transition-[grid-template-rows] duration-300 ease-in-out">
           <div className="overflow-hidden">
             <div className="px-5 pb-5">
-              <p className="mb-4 text-sm leading-relaxed text-stone-500 dark:text-stone-400">
+              <p className="mb-4 whitespace-pre-line text-sm leading-relaxed text-stone-500 dark:text-stone-400">
                 {desc}
               </p>
 
