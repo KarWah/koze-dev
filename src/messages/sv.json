@@ -44,7 +44,7 @@
     "heading": "Stacken",
     "subtitle": "En öppen sida om tekniken och besluten bakom koze.dev.",
     "tech_stack": "Kärnteknik",
-    "tech_stack_desc": "Byggd med Next.js 15, med React 19 och App Router för en snabb och modern webbupplevelse.",
+    "tech_stack_desc": "Byggd med Next.js 16, med React 19 och App Router för en snabb och modern webbupplevelse.",
     "deployment": "Hosting & Deployment",
     "deployment_desc": "Publicerad på Vercel med automatisk CI/CD från GitHub, vilket garanterar hög tillgänglighet och global prestanda.",
     "database": "Databas & ORM",

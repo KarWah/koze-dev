@@ -44,7 +44,7 @@
     "heading": "The Stack",
     "subtitle": "A transparency page about the technologies and decisions behind koze.dev.",
     "tech_stack": "Core Technologies",
-    "tech_stack_desc": "Built with Next.js 15, leveraging React 19 and the App Router for a fast, modern web experience.",
+    "tech_stack_desc": "Built with Next.js 16, leveraging React 19 and the App Router for a fast, modern web experience.",
     "deployment": "Hosting & Deployment",
     "deployment_desc": "Deployed on Vercel with automatic CI/CD from GitHub, ensuring high availability and global performance.",
     "database": "Database & ORM",
