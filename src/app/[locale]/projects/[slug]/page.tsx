@@ -151,7 +151,7 @@ export default async function ProjectDetailPage(
       </div>
 
       {/* 2. Main Body */}
-      <div className="mx-auto max-w-4xl px-6 pb-20">
+      <div className="relative mx-auto max-w-4xl px-6 pb-20">
         {/* Primary Cover Image, Video, or Embed */}
         {project.previewUrl && (
           <div className="-mt-14 mb-12 overflow-hidden rounded-2xl border border-stone-200 bg-neutral-950 shadow-2xl dark:border-neutral-800">
